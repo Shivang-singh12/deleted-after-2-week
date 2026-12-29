@@ -1,3 +1,6 @@
-HX -MF1200-01-40*40-FBA
+jdbc:postgresql://ep-super-meadow-br6l004p-pooler.c-6.ap-southeast-1.aws.neon.tech:5432/neondb?sslmode=require
 
-HX-MF1200-01-40x60-FBA
+
+neondb_owner
+
+npg_dxhFW1rbKBX8
